@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GuessNumber.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+            <!-- Professional Title -->
+            <Label Text="Guess The Number" 
+                   FontSize="32" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" 
+                   TextColor="Purple"/>
+
+            <!-- Professional Description -->
+            <Label Text="I am thinking of a number between 1 and 100. Can you guess it?" 
+                   FontSize="16" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"
+                   TextColor="DimGray"/>
+
+            <!-- Input Entry -->
+            <Entry x:Name="UserGuessEntry" 
+                   Placeholder="Enter your guess here" 
+                   Keyboard="Numeric" 
+                   HorizontalOptions="Center" 
+                   WidthRequest="220" 
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- Guess Button -->
+            <Button Text="Submit Guess" 
+                    Clicked="OnGuessButtonClicked" 
+                    HorizontalOptions="Center" 
+                    WidthRequest="160" 
+                    BackgroundColor="Purple" 
+                    TextColor="White"/>
+
+            <!-- Feedback / Result Label -->
+            <Label x:Name="ResultLabel" 
+                   Text="Good luck! Start guessing." 
+                   FontSize="18" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" 
+                   TextColor="DarkCyan"/>
+
+            <!-- Score / Attempts Label -->
+            <Label x:Name="AttemptsLabel" 
+                   Text="Total Attempts: 0" 
+                   FontSize="14" 
+                   HorizontalOptions="Center" 
+                   TextColor="Gray"/>
+
+            <!-- Restart Button -->
+            <Button Text="Reset Game" 
+                    Clicked="OnResetButtonClicked" 
+                    HorizontalOptions="Center" 
+                    WidthRequest="160" 
+                    BackgroundColor="SlateGray" 
+                    TextColor="White"
+                    Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
